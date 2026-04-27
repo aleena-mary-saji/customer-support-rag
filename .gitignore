@@ -1,0 +1,5 @@
+.env
+venv/
+chroma_db/
+uploaded_pdfs/
+__pycache__/
